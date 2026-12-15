@@ -4,6 +4,9 @@ run-name: "Run Git Actions"
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - lesson-31
 
 jobs:
   run-tests:
